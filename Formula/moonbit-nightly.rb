@@ -1,24 +1,24 @@
 class MoonbitNightly < Formula
   desc "Build system and package manager for the MoonBit language (nightly)"
   homepage "https://www.moonbitlang.com"
-  version "1.0.0-rc2+b468d982c-nightly"
+  version "1.0.0-rc2+35cf25e73-nightly"
   keg_only "it conflicts with moonbit"
 
   on_macos do
-    url "https://cli.moonbitlang.com/binaries/1.0.0-rc2%2Bb468d982c-nightly/moonbit-darwin-aarch64.tar.gz"
-    sha256 "89d085aa357cdbbb21a3e5a11f3a804d991a8fb3e78bf8d66a9480aec9cdedd1"
+    url "https://cli.moonbitlang.com/binaries/1.0.0-rc2%2B35cf25e73-nightly/moonbit-darwin-aarch64.tar.gz"
+    sha256 "8d410f8bd82b1afbd855e4ca19728fc4c53ee74cab7ce5f46bdfda45ea799d40"
     depends_on arch: :arm64
   end
 
   on_linux do
-    url "https://cli.moonbitlang.com/binaries/1.0.0-rc2%2Bb468d982c-nightly/moonbit-linux-x86_64.tar.gz"
-    sha256 "d8c498297303a0b08be350f108d866cd174c9604168884ddbd49a5b3659d4ad4"
+    url "https://cli.moonbitlang.com/binaries/1.0.0-rc2%2B35cf25e73-nightly/moonbit-linux-x86_64.tar.gz"
+    sha256 "3ecf505e759c35a74f0f78050fa3e1cedc914c3da2158d00f9c8fe875b45896e"
     depends_on arch: :x86_64
   end
 
   resource "core" do
-    url "https://cli.moonbitlang.com/cores/core-1.0.0-rc2%2Bb468d982c-nightly.tar.gz"
-    sha256 "8231c4d7b7ea8a479136878c1e1607c7880d267f90e0acaf7af017d194f98191"
+    url "https://cli.moonbitlang.com/cores/core-1.0.0-rc2%2B35cf25e73-nightly.tar.gz"
+    sha256 "9f6cbcfd5a51d1a5f205b7491a3bbc4d080f8d54e4c569faad9f043e23bde148"
   end
 
   def install
